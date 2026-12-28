@@ -10,3 +10,12 @@
 void setLEDRGBBColor(uint8_t r, uint8_t g, uint8_t b);
 void displayMenusInfos();
 void savePID();
+void loadPID();
+void saveProfile(unsigned int targetProfile);
+void loadProfile(unsigned int targetProfile);
+bool saveParameters(uint8_t profile);
+bool loadParameters(uint8_t profile);
+void loadProfileName(uint8_t id, char *buffer);
+void saveLastUsedProfile();
+void loadLastUsedProfile();
+void factoryReset();
